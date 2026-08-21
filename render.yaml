@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: alana-tech-task-treker
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m bot.main
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: TZ
+        value: Asia/Almaty
+      - key: DATA_DIR
+        value: /opt/render/project/src/data
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true

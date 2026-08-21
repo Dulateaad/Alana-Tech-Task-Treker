@@ -1,0 +1,6 @@
+python-telegram-bot[job-queue]==22.5
+python-dotenv==1.1.1
+dateparser==1.2.2
+starlette==0.47.2
+uvicorn==0.35.0
+tzdata==2025.2
